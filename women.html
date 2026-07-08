@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For the Gals | ECCENTRIC</title>
+  <style>
+    :root {
+      --dark-green: #2F4733;
+      --beige: #F1E9DF;
+      --black: #000000;
+      --white: #ffffff;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html, body {
+      height:100%; font-family:'Segoe UI',sans-serif;
+      background:var(--beige); color:var(--black);
+      display:flex; flex-direction:column;
+    }
+    header {
+      background:var(--dark-green); color:var(--white);
+      display:flex; align-items:center; justify-content:space-between;
+      padding:20px 40px; position:sticky; top:0; z-index:1000;
+    }
+    .logo img {
+      height:50px; width:auto; display:block;
+    }
+    nav a {
+      position:relative; color:var(--white);
+      text-decoration:none; margin-left:30px;
+      font-size:16px; text-transform:uppercase;
+    }
+    nav a::after {
+      content:""; position:absolute; left:0; bottom:-4px;
+      width:0; height:2px; background:var(--white);
+      transition:width .3s ease-in-out;
+    }
+    nav a:hover::after { width:100%; }
+
+    main {
+      flex:1; max-width:1200px; margin:0 auto; padding:60px 20px;
+    }
+    .intro {
+      text-align:center; margin-bottom:40px;
+    }
+    .intro h1 {
+      font-size:42px; color:var(--dark-green); margin-bottom:15px;
+    }
+    .intro p {
+      font-size:18px; color:#333;
+    }
+
+    .products-grid {
+      display:flex; flex-wrap:wrap; justify-content:center; gap:40px;
+    }
+    .product-card {
+      background:#fff; border-radius:12px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.08);
+      overflow:hidden; width:260px; text-align:center;
+      transition:transform .3s ease;
+    }
+    .product-card img {
+      width:100%; height:300px; object-fit:cover;
+    }
+    .product-card h3 {
+      font-size:18px; margin:15px 0 5px;
+      color:var(--dark-green);
+    }
+    .product-card p {
+      font-size:16px; margin-bottom:20px; color:#333;
+    }
+    .product-card:hover { transform:scale(1.03); }
+
+    footer {
+      background:var(--dark-green); color:var(--white);
+      text-align:center; padding:20px 10px; font-size:14px;
+      margin-top:60px;
+    }
+
+    @media(max-width:768px) {
+      .product-card { width:90%; }
+      .intro h1 { font-size:32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="homepage.html" class="logo">
+      <img src="https://ik.imagekit.io/jvkumfmgz/WhatsApp%20Image%202025-07-18%20at%2000.04.57_14b7dbb5.jpg?updatedAt=1752777613293" alt="Eccentric Logo">
+    </a>
+    <nav>
+      <a href="homepage.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="aboutpage.html">About</a>
+      <a href="represent.html">Represent</a>
+      <a href="contactpage.html">Contact</a>
+      <a href="custom.html">Custom</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <h1>For the Gals</h1>
+      <p>Bold, fierce, and unapologetic—fashion that empowers every moment.</p>
+    </div>
+
+    <div class="products-grid">
+      <div class="product-card">
+        <img src="https://i.pinimg.com/736x/1a/f5/23/1af5239ad0a3e27961ded396cb34ce6b.jpg" alt="Power Play Co-Ord">
+        <h3>Power Play Co-Ord Set</h3>
+        <p>₹1,600</p>
+      </div>
+      <div class="product-card">
+        <img src="https://i.pinimg.com/1200x/20/9e/6f/209e6fadc443f5766c818a9515ec46f4.jpg" alt="Celestial Hoodie">
+        <h3>Celestial Statement Hoodie</h3>
+        <p>₹1,450</p>
+      </div>
+      <div class="product-card">
+        <img src="https://i.pinimg.com/736x/2c/9f/35/2c9f358809321c93879435e424b06481.jpg" alt="Crop Top">
+        <h3>Glow Getter Crop Top</h3>
+        <p>₹799</p>
+      </div>
+      <div class="product-card">
+        <img src="https://i.pinimg.com/736x/7a/10/06/7a1006296009654113e2870d059a2e53.jpg" alt="Y2K Tee">
+        <h3>Y2K Graphic Tee</h3>
+        <p>₹999</p>
+      </div>
+      <div class="product-card">
+        <img src="https://img-va.myshopline.com/image/store/1741579819652/73449936a53a644f9aa3b112f303669f.png" alt="Wide-Leg Pants">
+        <h3>Aesthetic Wide-Leg Pants</h3>
+        <p>₹1,300</p>
+      </div>
+      <div class="product-card">
+        <img src="https://i.pinimg.com/1200x/ea/d5/39/ead53912b04beec64e3d2370ef7933f6.jpg" alt="Statement Blazer">
+        <h3>Statement Blazer Fit</h3>
+        <p>₹1,550</p>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 ECCENTRIC | All rights reserved.
+  </footer>
+
+</body>
+</html>

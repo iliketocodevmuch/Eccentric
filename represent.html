@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>REPRESENT | ECCENTRIC</title>
+
+  <!-- ========== COLOURS & BASICS ========== -->
+  <style>
+    :root {
+      --dark-green: #2F4733;
+      --beige:      #F1E9DF;
+      --black:      #000000;
+      --white:      #ffffff;
+    }
+
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      font-family:'Segoe UI',sans-serif;
+      background:var(--beige);
+      color:var(--black);
+      scroll-behavior:smooth;
+    }
+    a{text-decoration:none;}
+
+    /* ---------- Header ---------- */
+    header{
+      background:var(--dark-green);
+      color:var(--white);
+      display:flex;justify-content:space-between;align-items:center;
+      padding:20px 40px;position:sticky;top:0;z-index:1000;
+    }
+    .logo{font-size:30px;font-weight:700;letter-spacing:3px;}
+
+    /* LOGO IMAGE */
+    .logo img {
+      height: 50px;
+      width: auto;
+      display: block;
+    }
+
+    nav a{
+      position:relative;color:var(--white);margin-left:30px;
+      text-transform:uppercase;font-size:16px;
+    }
+    nav a::after{
+      content:"";position:absolute;left:0;bottom:-4px;width:0;height:2px;
+      background:var(--white);transition:width .3s ease;
+    }
+    nav a:hover::after{width:100%;}
+
+    /* ---------- Hero ---------- */
+    .hero{
+      text-align:center;padding:120px 20px 80px;
+      position:relative;overflow:hidden;
+    }
+    .hero::before{
+      content:"";position:absolute;inset:0;
+      background:url('https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=1200&q=60') center/cover;
+      opacity:.09;z-index:0;
+    }
+    .hero h1,.hero p{position:relative;z-index:1;}
+    .hero h1{font-size:50px;letter-spacing:2px;color:var(--dark-green);}
+    .hero p{font-size:20px;max-width:700px;margin:20px auto 0;}
+
+    /* ---------- Ambassadors Grid ---------- */
+    .ambassador-section{padding:60px 20px;text-align:center;}
+    .ambassadors{
+      display:flex;justify-content:center;flex-wrap:wrap;gap:40px;margin-top:40px;
+    }
+    .ambassador-card{
+      background:#fff;border-radius:12px;width:260px;overflow:hidden;
+      box-shadow:0 4px 12px rgba(0,0,0,.08);transition:transform .3s ease;
+    }
+    .ambassador-card img{width:100%;height:320px;object-fit:cover;}
+    .ambassador-card h3{font-size:22px;margin:15px 0 4px;color:var(--dark-green);}
+    .ambassador-card p{font-size:16px;margin-bottom:18px;color:#444;}
+    .ambassador-card:hover{transform:scale(1.03);}
+
+    /* ---------- Campaign Spotlight ---------- */
+    .promo-section{padding:60px 20px;text-align:center;}
+    .promo-grid{
+      display:flex;justify-content:center;flex-wrap:wrap;gap:40px;margin-top:40px;
+    }
+    .promo-card{
+      width:300px;overflow:hidden;border-radius:12px;
+      box-shadow:0 4px 12px rgba(0,0,0,.08);transition:transform .3s ease;
+      background:#fff;
+    }
+    .promo-card img{width:100%;height:320px;object-fit:cover;}
+    .promo-card h4{font-size:18px;margin:15px;color:var(--dark-green);}
+    .promo-card:hover{transform:scale(1.03);}
+
+    /* ---------- Footer ---------- */
+    footer{
+      background:var(--dark-green);color:var(--white);
+      text-align:center;padding:20px 10px;margin-top:60px;
+    }
+
+    /* ---------- Responsive ---------- */
+    @media(max-width:768px){
+      .hero h1{font-size:38px;}
+      .hero p{font-size:16px;}
+
+      .ambassador-card,.promo-card{width:90%;}
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header>
+
+    <a href="homepage.html" class="logo">
+      <img src="https://ik.imagekit.io/jvkumfmgz/WhatsApp%20Image%202025-07-18%20at%2000.04.57_14b7dbb5.jpg?updatedAt=1752777613293" alt="Eccentric Logo">
+    </a>
+
+    <nav>
+      <a href="homepage.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="aboutpage.html">About</a>
+      <a href="represent.html">Represent</a>
+      <a href="contactpage.html">Contact</a>
+      <a href="custom.html">Custom</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <h1>REPRESENT</h1>
+    <p>Kartik Aaryan &amp; Ananya Panday headline ECCENTRIC’s movement of fearless self‑expression.</p>
+  </section>
+
+  <!-- ===== AMBASSADORS ===== -->
+  <section class="ambassador-section">
+    <h2>Meet the Voices</h2>
+    <div class="ambassadors">
+      <!-- Kartik -->
+      <div class="ambassador-card">
+        <img src="https://www.tribuneindia.com/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhldHJpYnVuZS1zb3J0ZC1wcm8tcHJvZC1zb3J0ZC9tZWRpYTZkYWZiZjQwLWEzZTQtMTFlZi1hNjI2LWQ5ZDRhZTViZWQ1Ni5wbmc=" alt="Kartik Aaryan">
+        <h3>Kartik Aaryan</h3>
+        <p>Relatable Rebel</p>
+      </div>
+      <!-- Ananya -->
+      <div class="ambassador-card">
+        <img src="https://i.pinimg.com/736x/50/26/5c/50265cab1ac2cef53335d8d083b7692c.jpg" alt="Ananya Panday">
+        <h3>Ananya Panday</h3>
+        <p>The Statement Herself</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROMOTIONS / CAMPAIGNS ===== -->
+  <section class="promo-section">
+    <h2>Campaign Spotlight</h2>
+    <div class="promo-grid">
+      <div class="promo-card">
+        <img src="https://i.pinimg.com/736x/26/dd/0a/26dd0a3690a4b0de21e3ae24caa9430d.jpg" alt="Kartik wearing ECCENTRIC Hoodie">
+        <h4>Kartik × Rebel Pulse<br><small></small></h4>
+      </div>
+      <div class="promo-card">
+        <img src="https://i.pinimg.com/1200x/54/03/6d/54036d3487229348f6b77766c822291f.jpg" alt="Ananya in Retro Pop Tee">
+        <h4>Ananya × Retro Pop<br><small></small></h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    &copy; 2025 ECCENTRIC | All rights reserved.
+  </footer>
+
+</body>
+</html>

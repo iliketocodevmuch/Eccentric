@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About | ECCENTRIC</title>
+  <style>
+    :root {
+      --dark-green: #335438;
+      --beige: #F1E9DF;
+      --black: #000000;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--beige);
+      color: var(--black);
+    }
+
+    header {
+      background-color: var(--dark-green);
+      color: var(--white);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    /* LOGO IMAGE */
+    .logo img {
+      height: 50px;
+      width: auto;
+      display: block;
+    }
+
+    .logo {
+      font-size: 30px;
+      font-weight: 700;
+      letter-spacing: 3px;
+    }
+
+    nav a {
+      position: relative;
+      color: var(--white);
+      text-decoration: none;
+      margin-left: 30px;
+      font-size: 16px;
+      text-transform: uppercase;
+      transition: opacity 0.3s ease;
+    }
+
+    nav a:hover {
+      opacity: 0.75;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background-color: var(--white);
+      transition: width 0.3s ease-in-out;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    .container {
+      padding: 80px 20px 60px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h1 {
+      font-size: 42px;
+      color: var(--dark-green);
+      margin-bottom: 20px;
+      text-align: center;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.7;
+      margin-bottom: 30px;
+      text-align: center;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .team {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .member {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      width: 220px;
+      text-align: center;
+    }
+
+    .member img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    .member h3 {
+      font-size: 18px;
+      margin-bottom: 5px;
+      color: var(--dark-green);
+    }
+
+    .member p {
+      font-size: 14px;
+      color: #333;
+    }
+
+    .quote {
+      font-size: 22px;
+      font-style: italic;
+      text-align: center;
+      margin: 60px auto 20px;
+      color: var(--dark-green);
+      max-width: 700px;
+    }
+
+    footer {
+      background-color: var(--dark-green);
+      color: var(--white);
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 60px;
+    }
+
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 32px;
+      }
+      .member {
+        width: 80%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    
+    <a href="homepage.html" class="logo">
+      <img src="https://ik.imagekit.io/jvkumfmgz/WhatsApp%20Image%202025-07-18%20at%2000.04.57_14b7dbb5.jpg?updatedAt=1752777613293" alt="Eccentric Logo">
+    </a>
+
+
+    <nav>
+        <a href="homepage.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="aboutpage.html">About</a>
+      <a href="represent.html">Represent</a>
+      <a href="contactpage.html">Contact</a>
+      <a href="custom.html">Custom</a>
+  </header>
+
+  <div class="container">
+    <h1>Our Story</h1>
+    <p>ECCENTRIC was born in a college dorm room with five dreamers and one wild idea — redefine fashion through unapologetic individuality. We're not just another Gen Z clothing brand. We are the rebellion stitched in cotton, the vibe check passed in oversized tees, the attitude of an era that’s done playing safe.</p>
+
+   <h1>Meet the Founders</h1>
+<div class="team">
+  <div class="member">
+    <h3>Yash Parekh</h3>
+    <p>Vision & Branding</p>
+  </div>
+  <div class="member">
+    <h3>Krutarth Mistry</h3>
+    <p>Design Lead</p>
+  </div>
+  <div class="member">
+    <h3>Jash Panchal</h3>
+    <p>Marketing & Strategy</p>
+  </div>
+  <div class="member">
+    <h3>Jash Raval</h3>
+    <p>Social Media Head</p>
+  </div>
+  <div class="member">
+    <h3>Pratham Modi</h3>
+    <p>Finance & Ops</p>
+  </div>
+</div>
+
+
+    <h1><br>Our Mission</h1>
+    <p>At ECCENTRIC, our mission is to empower the voices of Gen Z through fashion that speaks louder than trends. We don’t design just to sell — we design to disrupt, inspire, and amplify individuality. Born from the minds of five unapologetically creative students, ECCENTRIC stands for boldness, originality, and rebellion against the ordinary.</p>
+
+    <h1>Our Vision</h1>
+    <p>Our vision is to become the ultimate cultural symbol of Gen Z’s fearless self-expression — not just a fashion brand, but a creative movement. We aim to build a platform that merges streetwear with storytelling, where every outfit tells a tale of rebellion, identity, and freedom.</p>
+
+    <p class="quote">“Normal is boring. ECCENTRIC is better.”</p>
+  </div>
+
+  <footer>
+    &copy; 2025 ECCENTRIC | All Rights Reserved.
+  </footer>
+
+</body>
+</html>

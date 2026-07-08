@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact | ECCENTRIC</title>
+  <style>
+    :root {
+      --dark-green: #2F4733;
+      --beige: #F1E9DF;
+      --black: #000000;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--beige);
+      color: var(--black);
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: var(--dark-green);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo img {
+      height: 50px;
+      width: auto;
+      display: block;
+    }
+
+    nav a {
+      position: relative;
+      color: var(--white);
+      text-decoration: none;
+      margin-left: 30px;
+      font-size: 16px;
+      text-transform: uppercase;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background-color: var(--white);
+      transition: width 0.3s ease-in-out;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      flex: 1;
+      max-width: 1000px;       /* widened from 800px */
+      margin: 60px auto;
+      padding: 0 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: var(--dark-green);
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    form {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      display: grid;
+      gap: 20px;
+    }
+
+    label {
+      font-size: 14px;
+      color: #333;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 120px;
+    }
+
+    .btn-submit {
+      background-color: var(--dark-green);
+      color: var(--white);
+      padding: 14px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn-submit:hover {
+      background-color: #1f3324;
+      transform: scale(1.02);
+    }
+
+    footer {
+      background-color: var(--dark-green);
+      color: var(--white);
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        margin-left: 15px;
+        font-size: 14px;
+      }
+      h1 {
+        font-size: 28px;
+      }
+      main {
+        margin: 40px auto;
+      }
+      form {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="homepage.html" class="logo">
+      <img src="https://ik.imagekit.io/jvkumfmgz/WhatsApp%20Image%202025-07-18%20at%2000.04.57_14b7dbb5.jpg?updatedAt=1752777613293" alt="Eccentric Logo">
+    </a>
+    <nav>
+      <a href="homepage.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="aboutpage.html">About</a>
+      <a href="represent.html">Represent</a>
+      <a href="contactpage.html">Contact</a>
+      <a href="custom.html">Custom</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Any Queries/ feedback</h1>
+    <form action="#" method="POST">
+      <div>
+        <label for="name">Your Name</label>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div>
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+      <div>
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required>
+      </div>
+      <div>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <button type="submit" class="btn-submit">Send Message</button>
+    </form>
+  </main>
+
+  <footer>
+    &copy; 2025 ECCENTRIC | All rights reserved.
+  </footer>
+
+</body>
+</html>

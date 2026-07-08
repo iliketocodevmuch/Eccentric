@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Customize | ECCENTRIC</title>
+
+  <!-- ========== COLOURS & BASICS ========== -->
+  <style>
+    :root {
+      --dark-green: #2F4733;
+      --beige:      #F1E9DF;
+      --black:      #000000;
+      --white:      #ffffff;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--beige);
+      color: var(--black);
+      scroll-behavior: smooth;
+    }
+    a { text-decoration: none; }
+
+    /* ========== HEADER ========== */
+    header {
+      background: var(--dark-green);
+      color: var(--white);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo img {
+      height: 50px;
+      width: auto;
+      display: block;
+    }
+
+    nav a {
+      color: var(--white);
+      margin-left: 30px;
+      text-transform: uppercase;
+      font-size: 16px;
+      position: relative;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      background: var(--white);
+      transition: width 0.3s ease;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      text-align: center;
+      padding: 100px 20px 40px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      letter-spacing: 2px;
+      color: var(--dark-green);
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 700px;
+      margin: 20px auto 0;
+    }
+
+    /* ========== FORM SECTION ========== */
+    .form-section {
+      max-width: 900px;
+      margin: auto;
+      padding: 60px 20px;
+    }
+
+    form {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,.1);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+    }
+
+    .form-group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    input, select, textarea {
+      padding: 12px;
+      font-size: 1rem;
+      border: none;
+      border-radius: 8px;
+      background-color: #f5f5f5;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    .full-width {
+      grid-column: span 2;
+    }
+
+    button {
+      padding: 14px;
+      font-size: 1rem;
+      background: var(--dark-green);
+      color: var(--white);
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #1e3323;
+    }
+
+    /* ========== FOOTER ========== */
+    footer {
+      background: var(--dark-green);
+      color: var(--white);
+      text-align: center;
+      padding: 20px 10px;
+      margin-top: 60px;
+    }
+
+    /* ========== RESPONSIVE ========== */
+    @media(max-width: 768px) {
+      form {
+        grid-template-columns: 1fr;
+      }
+      .full-width {
+        grid-column: span 1;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header>
+    <a href="homepage.html" class="logo">
+      <img src="https://ik.imagekit.io/jvkumfmgz/WhatsApp%20Image%202025-07-18%20at%2000.04.57_14b7dbb5.jpg?updatedAt=1752777613293" alt="Eccentric Logo">
+    </a>
+
+    <nav>
+      <a href="homepage.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="aboutpage.html">About</a>
+      <a href="represent.html">Represent</a>
+      <a href="contactpage.html">Contact</a>
+      <a href="custom.html">Custom</a>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <h1>Customize Your Fit</h1>
+    <p>Pick your base, drop your vibe. ECCENTRIC lets you wear your mind.</p>
+  </section>
+
+  <!-- ========== FORM ========== -->
+  <section class="form-section">
+    <form>
+      <div class="form-group">
+        <label for="garment">Select Garment</label>
+        <select id="garment">
+          <option value="hoodie">Hoodie</option>
+          <option value="tshirt">T-Shirt</option>
+          <option value="jacket">Jacket</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="color">Color</label>
+        <select id="color">
+          <option>Black</option>
+          <option>White</option>
+          <option>Olive</option>
+          <option>Grey</option>
+          <option>Red</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="theme">Graphic Theme</label>
+        <select id="theme">
+          <option>Skull</option>
+          <option>Graffiti</option>
+          <option>Anime</option>
+          <option>Sports</option>
+          <option>Royal Knight</option>
+          <option>Minimal</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="size">Size</label>
+        <select id="size">
+          <option>S</option>
+          <option>M</option>
+          <option>L</option>
+          <option>XL</option>
+          <option>XXL</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="text">Custom Text (optional)</label>
+        <input type="text" id="text" placeholder="e.g., DRIP KING">
+      </div>
+
+      <div class="form-group">
+        <label for="upload">Upload Design</label>
+        <input type="file" id="upload" accept="image/*">
+      </div>
+
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="text" id="phone" placeholder="+91-XXXXXXXXXX">
+      </div>
+
+      <div class="form-group full-width">
+        <label for="notes">Special Instructions</label>
+        <textarea id="notes" rows="4" placeholder="Want print on sleeves or back? Mention here."></textarea>
+      </div>
+
+      <div class="form-group full-width">
+        <button type="submit">Preview Design</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    &copy; 2025 ECCENTRIC | All rights reserved.
+  </footer>
+
+</body>
+</html>

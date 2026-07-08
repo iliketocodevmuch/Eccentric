@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ECCENTRIC - Home</title>
+  <style>
+    :root {
+      --dark-green: #2F4733;
+      --beige: #F1E9DF;
+      --black: #000000;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body, html {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--beige);
+      color: var(--black);
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      background-color: var(--dark-green);
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+    }
+
+    .logo img {
+      height: 50px;
+      width: auto;
+      display: block;
+    }
+
+    nav a {
+      position: relative;
+      color: var(--white);
+      text-decoration: none;
+      margin-left: 30px;
+      font-size: 16px;
+      text-transform: uppercase;
+      transition: opacity 0.3s ease;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background-color: var(--white);
+      transition: width 0.3s ease-in-out;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    .hero {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 100px 20px 140px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-image: url('https://i.pinimg.com/736x/c5/37/8e/c5378e53bb5a2c881961352a43c200db.jpg');
+      background-size: cover;
+      background-position: center;
+      opacity: 0.08;
+      z-index: 0;
+    }
+
+    .hero h1,
+    .hero p,
+    .btn {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      color: var(--dark-green);
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+      padding-top: 40px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 700px;
+      margin-bottom: 35px;
+    }
+
+    .btn {
+      background-color: var(--dark-green);
+      color: var(--white);
+      padding: 14px 28px;
+      font-size: 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.3s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:hover {
+      background-color: #1f3324;
+      transform: scale(1.05);
+    }
+
+    .btn:active {
+      transform: scale(0.95);
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    footer {
+      background-color: var(--dark-green);
+      color: var(--white);
+      text-align: center;
+      padding: 15px 10px;
+      font-size: 14px;
+      margin-top: 60px;
+    }
+
+    .manifesto, .collection-preview, .why-us, .cta {
+      padding: 60px 20px;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .manifesto h2,
+    .collection-preview h2,
+    .why-us h2,
+    .cta h2 {
+      font-size: 36px;
+      color: var(--dark-green);
+      margin-bottom: 20px;
+      letter-spacing: 1px;
+    }
+
+    .manifesto p,
+    .cta p {
+      max-width: 800px;
+      margin: 0 auto;
+      font-size: 18px;
+    }
+
+    .collection-preview .grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-top: 30px;
+    }
+
+    .card {
+      width: 250px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .card p {
+      padding: 15px;
+      font-weight: 600;
+      color: var(--black);
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .why-us .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .feature {
+      background-color: #fff;
+      border-radius: 12px;
+      padding: 30px 20px;
+      max-width: 280px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+      transition: transform 0.3s ease;
+    }
+
+    .feature h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: var(--dark-green);
+    }
+
+    .feature p {
+      font-size: 16px;
+      color: #333;
+    }
+
+    .feature:hover {
+      transform: translateY(-5px);
+    }
+
+    .cta input[type="email"] {
+      padding: 14px;
+      width: 280px;
+      max-width: 90%;
+      margin-top: 20px;
+      margin-bottom: 10px;
+      border: 1px solid #aaa;
+      border-radius: 6px;
+      font-size: 16px;
+    }
+
+    .cta button {
+      margin-top: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 36px;
+      }
+
+      .hero p,
+      .manifesto p,
+      .cta p {
+        font-size: 16px;
+      }
+
+      .card {
+        width: 90%;
+      }
+
+      nav a {
+        margin-left: 15px;
+        font-size: 14px;
+      }
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="homepage.html" class="logo">
+      <img src="https://via.placeholder.com/150x50?text=LOGO" alt="Eccentric Logo">
+    </a>
+    <nav>
+      <a href="homepage.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="aboutpage.html">About</a>
+      <a href="represent.html">Represent</a>
+      <a href="contactpage.html">Contact</a>
+      <a href="custom.html">Custom</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Unleash Your Style</h1>
+    <p>At ECCENTRIC, we don't follow trends — we make them. Designed by rebels, for rebels. Be bold. Be unique. Be ECCENTRIC.</p>
+    <a href="products.html" class="btn">Explore Collection</a>
+  </section>
+
+  <section class="manifesto">
+    <h2>Not Just Clothes. It’s a Movement.</h2>
+    <p>ECCENTRIC isn’t about fitting in. We create designs that challenge the norm — for the misfits, the artists, the rebels, and the risk-takers. If you’re not afraid to be different, you’re one of us.</p>
+  </section>
+
+  <section class="collection-preview">
+    <h2>Fresh Drops</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="https://i.pinimg.com/1200x/d0/f9/5f/d0f95fc644ed04a8f4ec1cbcf6f0076d.jpg" alt="Drop 1">
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/736x/8d/f9/50/8df950365f47151b2b99b8365d43cc77.jpg" alt="Drop 2">
+      </div>
+      <div class="card">
+        <img src="https://i.pinimg.com/736x/a2/5f/48/a25f486571a8707c9ab33164055035fd.jpg" alt="Drop 3">
+      </div>
+    </div>
+  </section>
+
+  <section class="why-us">
+    <h2>Why ECCENTRIC?</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>Bold Aesthetics</h3>
+        <p>Designs that pop and provoke. Made to be seen. Made to express you.</p>
+      </div>
+      <div class="feature">
+        <h3>Gen Z Culture</h3>
+        <p>Rooted in individuality, identity, and not giving a damn about the rules.</p>
+      </div>
+      <div class="feature">
+        <h3>Earth-Inspired</h3>
+        <p>Sustainable materials. Ethical production. Because the future matters.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Join the Movement</h2>
+    <p>Be the first to hear about drops, collabs, and chaos. No spam, just vibes.</p>
+    <input type="email" placeholder="Your email">
+    <button class="btn">Stay Updated</button>
+  </section>
+
+  <footer>
+    &copy; 2025 ECCENTRIC | All rights reserved.
+  </footer>
+
+</body>
+</html>

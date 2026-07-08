@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For the Homies | ECCENTRIC</title>
+  <style>
+    :root {
+      --dark-green: #2F4733;
+      --beige: #F1E9DF;
+      --black: #000000;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--beige);
+      color: var(--black);
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: var(--dark-green);
+      color: var(--white);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    /* LOGO IMAGE */
+    .logo img {
+      height: 50px;
+      width: auto;
+      display: block;
+    }
+
+    nav a {
+      position: relative;
+      color: var(--white);
+      text-decoration: none;
+      margin-left: 30px;
+      font-size: 16px;
+      text-transform: uppercase;
+    }
+
+    nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0%;
+      height: 2px;
+      background-color: var(--white);
+      transition: width 0.3s ease-in-out;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    main {
+      flex: 1;
+      padding: 60px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .intro {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .intro h1 {
+      font-size: 42px;
+      color: var(--dark-green);
+      margin-bottom: 15px;
+    }
+
+    .intro p {
+      font-size: 18px;
+      color: #333;
+    }
+
+    .products-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    .product-card {
+      background-color: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      width: 260px;
+      transition: transform 0.3s ease;
+      text-align: center;
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 300px;
+      object-fit: cover;
+    }
+
+    .product-card h3 {
+      font-size: 18px;
+      margin: 15px 0 5px;
+      color: var(--dark-green);
+    }
+
+    .product-card p {
+      font-size: 16px;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .product-card:hover {
+      transform: scale(1.03);
+    }
+
+    footer {
+      background-color: var(--dark-green);
+      color: var(--white);
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 14px;
+    }
+
+    @media (max-width: 768px) {
+      .product-card {
+        width: 90%;
+      }
+
+      .intro h1 {
+        font-size: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+     <!-- Logo image: paste your URL below -->
+    <a href="homepage.html" class="logo">
+      <img src="https://ik.imagekit.io/jvkumfmgz/WhatsApp%20Image%202025-07-18%20at%2000.04.57_14b7dbb5.jpg?updatedAt=1752777613293" alt="Eccentric Logo">
+    </a>
+
+   
+    <nav>
+      <a href="homepage.html">Home</a>
+      <a href="products.html">Shop</a>
+      <a href="aboutpage.html">About</a>
+      <a href="represent.html">Represent</a>
+      <a href="contactpage.html">Contact</a>
+      <a href="custom.html">Custom</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="intro">
+      <h1>For the Homies</h1>
+      <p>Men’s fashion, bold fits only. Engineered for swagger, not subtlety.</p>
+    </div>
+
+    <div class="products-grid">
+      <div class="product-card">
+  <img src="https://assets.myntassets.com/w_412,q_60,dpr_2,fl_progressive/assets/images/2024/NOVEMBER/8/rZAWwucQ_c6e1783c7c704c78a7c1cf1a63dd4b2f.jpg" alt="Men's Fit 1">
+  <h3>Street Knight Jacket</h3>
+  <p>₹1,600</p>
+</div>
+
+<div class="product-card">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaLitkGtcneRe8ScwR27ZLM03saSYYhsSsyg&s" alt="Men's Fit 2">
+  <h3>Fast Lane Hoodie</h3>
+  <p>₹1,500</p>
+</div>
+
+<div class="product-card">
+  <img src="https://i.pinimg.com/1200x/ec/b1/69/ecb1698488e7eecef2cf1dc2c2aaccd2.jpg" alt="Men's Fit 3">
+  <h3>Arcade Core Tee</h3>
+  <p>₹1,100</p>
+</div>
+
+<div class="product-card">
+  <img src="https://i.pinimg.com/1200x/3e/d2/1c/3ed21c9d36645f8b7cd24f8945a71367.jpg" alt="Men's Fit 4">
+  <h3>Arena Training Shorts</h3>
+  <p>₹700</p>
+</div>
+
+<div class="product-card">
+  <img src="https://i.pinimg.com/1200x/b7/01/61/b701616784b64609220ed71ae4d22584.jpg" alt="Men's Fit 5">
+  <h3>Alpha Flannel Shirt</h3>
+  <p>₹1,299</p>
+</div>
+
+<div class="product-card">
+  <img src="https://i.pinimg.com/736x/25/b1/e9/25b1e9a9c6e9fb403a5d50397f4bb36e.jpg " alt="Men's Fit 6">
+  <h3>Checkmate Cargo Pants</h3>
+  <p>₹999</p>
+</div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2025 ECCENTRIC | All rights reserved.
+  </footer>
+
+</body>
+</html>
